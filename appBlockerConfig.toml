@@ -1,0 +1,9 @@
+
+
+bannedList = ["Notepad.exe","RiotClientServices.exe", "LeagueClient.exe","TFTClient.exe"]
+
+schedule = [
+    [0,0,0,0,1,1,0], # day 
+    [0,0,0,0,15,0,0], # start time
+    [0,0,0,0,24,24,0] # end time
+    ]
